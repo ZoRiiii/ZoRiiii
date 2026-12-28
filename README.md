@@ -8,3 +8,5 @@ Funny facts about me:
 - Kitty
 - Quadix Developer 
 - Constant Game Engine Developer
+
+For 7 years, I've been creating incredible projects that terrify whole world!!!!!
