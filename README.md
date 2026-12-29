@@ -5,6 +5,9 @@ Funny facts about me:
 - Make
 - CMake
 - RAW BUILD FROM NOTHING!!!
+- SQL?!?!?!?!?
+- MySQL?!?!?!?!?
+- WinApi Fun!!!!
 - HTML/CSS/JS hater (but using it for my forum 😭)
 - A little bit Java (nah)
 - OpenGL 3.0+ Fun
