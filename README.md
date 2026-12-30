@@ -16,3 +16,5 @@ Funny facts about me:
 - Constant Game Engine Developer
 
 For 7 years, I've been creating incredible projects that terrify whole world!!!!!
+
+<img width="745" height="653" alt="image" src="https://github.com/user-attachments/assets/24021af9-fdd8-43d7-b950-0cb8ab375bbd" />
